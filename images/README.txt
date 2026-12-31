@@ -1,0 +1,1 @@
+Product photos are currently loaded from remote Unsplash image URLs listed in js/products.js. The local product-placeholder.svg is used as a fallback. Replace remote URLs with licensed or business-owned image files for a commercial deployment.

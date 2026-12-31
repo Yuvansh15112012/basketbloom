@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="BasketBloom product placeholder">
+  <rect width="800" height="600" fill="#f1f5ec"/>
+  <circle cx="400" cy="250" r="104" fill="#dcebd8"/>
+  <path d="M400 320c-75-36-91-102-51-143 27-27 58-12 51 22 9-34 40-49 67-22 40 41 24 107-51 143Z" fill="#2d7652"/>
+  <path d="M400 198c-5 34-8 72 0 118" fill="none" stroke="#f1f5ec" stroke-width="9" stroke-linecap="round"/>
+  <text x="400" y="455" text-anchor="middle" fill="#244b38" font-family="Arial,sans-serif" font-size="42" font-weight="700">BasketBloom</text>
+  <text x="400" y="495" text-anchor="middle" fill="#718272" font-family="Arial,sans-serif" font-size="22">Product image</text>
+</svg>

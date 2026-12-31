@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Contact BasketBloom for product availability, store details and WhatsApp enquiries."><meta name="theme-color" content="#1f6847"><title>Contact Us | BasketBloom</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="css/style.css"></head>
+<body data-page="contact">
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">✿</span><span><span class="brand-name">Basket<span>Bloom</span></span><span class="brand-tagline">FRESH CHOICES, EVERY DAY</span></span></a><nav class="site-nav" aria-label="Main navigation"><a href="index.html" data-page-link="home">Home</a><a href="shop.html" data-page-link="shop">Products</a><a href="offers.html" data-page-link="offers">Today's Offers</a><a href="about.html" data-page-link="about">About Us</a><a href="contact.html" data-page-link="contact">Contact</a></nav><div class="header-actions"><a class="btn btn-primary btn-small" href="#contactForm">Send an enquiry <span>↗</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button></div></div></header>
+  <main>
+    <section class="page-hero"><div class="container page-hero-grid"><div><div class="breadcrumb"><a href="index.html">Home</a> / Contact Us</div><span class="eyebrow">WE'RE HERE TO HELP</span><h1>Let's make it<br>easy to connect.</h1><p>Ask about a product, check availability or find out more about the store. Choose the contact method that works best for you.</p></div><div class="page-hero-art">💬</div></div></section>
+    <section class="section"><div class="container">
+      <div class="contact-grid">
+        <aside class="contact-info-card"><h2>Contact details</h2><p>Replace these example details with the supermarket's actual business information before publishing.</p>
+          <div class="contact-detail"><span class="contact-detail-icon">📍</span><div><small>VISIT OUR STORE</small><strong data-store-address></strong></div></div>
+          <div class="contact-detail"><span class="contact-detail-icon">☎</span><div><small>CALL US</small><a data-store-phone-link href="#"><span data-store-phone></span></a></div></div>
+          <div class="contact-detail"><span class="contact-detail-icon">✉</span><div><small>EMAIL</small><a data-store-email-link href="#"><span data-store-email></span></a></div></div>
+          <div class="contact-detail"><span class="contact-detail-icon">🕒</span><div><small>STORE HOURS</small><strong data-store-hours></strong></div></div>
+          <button type="button" class="btn btn-whatsapp" data-general-whatsapp>Chat with us on WhatsApp <span>↗</span></button>
+        </aside>
+        <section class="contact-form-card"><h2>Send us an enquiry</h2><p class="form-intro">Fill in the form and we'll prepare your message in WhatsApp. You can review and send it from WhatsApp.</p>
+          <form id="contactForm">
+            <div class="form-grid">
+              <div class="form-field"><label for="name">Your name *</label><input id="name" name="name" type="text" placeholder="e.g. Priya Sharma" autocomplete="name" required maxlength="80"></div>
+              <div class="form-field"><label for="phone">Your phone number *</label><input id="phone" name="phone" type="tel" placeholder="Your contact number" autocomplete="tel" required minlength="7" maxlength="18"></div>
+              <div class="form-field full"><label for="subject">Enquiry type</label><select id="subject" name="subject"><option>Product availability</option><option>Today's offers</option><option>Store timings and location</option><option>General enquiry</option><option>Feedback</option></select></div>
+              <div class="form-field full"><label for="message">Your message *</label><textarea id="message" name="message" placeholder="Write your question here…" required minlength="5" maxlength="1000"></textarea></div>
+            </div>
+            <button class="btn btn-primary" type="submit">Prepare WhatsApp message <span>↗</span></button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+      <div class="map-section"><div class="map-heading"><div><h3>Find our store</h3><p>Map location is controlled from the address settings in js/products.js.</p></div><a class="text-link" data-map-link href="https://www.google.com/maps" target="_blank" rel="noopener">Open in Google Maps <span>↗</span></a></div><iframe class="map-frame" id="storeMap" title="BasketBloom store location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="about:blank"></iframe></div>
+      <p class="notice mt-24">Demo setup note: the WhatsApp number, phone, email, address, business hours and map search are placeholders. Update them in <strong>js/products.js</strong>. The contact form does not store or email submissions; it opens a pre-filled WhatsApp message.</p>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="index.html"><span class="brand-mark">✿</span><span><span class="brand-name">Basket<span>Bloom</span></span><span class="brand-tagline">FRESH CHOICES, EVERY DAY</span></span></a><p>Your neighbourhood destination for fresh picks, pantry favourites and everyday essentials.</p><span class="demo-note">✦ Fictional portfolio demonstration website</span></div><div class="footer-col"><h3>Explore</h3><a href="index.html">Home</a><a href="shop.html">Products</a><a href="offers.html">Today's Offers</a><a href="about.html">About Us</a></div><div class="footer-col"><h3>Get in touch</h3><a href="contact.html">Contact Us</a><a href="contact.html">WhatsApp enquiries</a><a data-map-link href="https://www.google.com/maps" target="_blank" rel="noopener">Find our store</a></div><div class="footer-col"><h3>Store details</h3><p data-store-address></p><p data-store-hours></p><a data-store-phone-link href="#"><span data-store-phone></span></a></div></div><div class="footer-bottom"><span>© <span data-store-year></span> <span data-store-name>BasketBloom</span>. All rights reserved.</span><span>Fictional portfolio demonstration website</span></div></div></footer>
+  <script src="js/products.js"></script><script src="js/main.js"></script><script src="js/contact.js"></script>
+</body></html>
